@@ -27,6 +27,16 @@ console.log(typeof new Object() === typeof new Date()); //true
 console.log(typeof new Array() === typeof new Date()); //true
 
 
+console.log("comparing value type");
+let num1 = 10;
+let num2 = num1;
+console.log(num1 === num2); // true, as both are equal
+num2 = 10;
+console.log(num1 === num2); // true, as both are still equal
+num1 = 30;
+console.log(num1 === num2); // false, as num1 has changed to 30
+
+
 console.log("comparing reference type");
 const array1 = [10];
 const array2 = [10];
